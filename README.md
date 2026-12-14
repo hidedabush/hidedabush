@@ -1,61 +1,76 @@
-# Nguyen Hang
+\<!-- GPU DOT-MATRIX HERO -->
 
-**Building systems closer to the hardware.**
+\<p align="center">   \<img src="./gpu-dots.svg" width="100%" alt="GPU rendered in individual dots"/> \</p>
 
-Computer Science student at the **University of Houston** · Incoming Software Engineering Intern at **Capital One**.
+\<h1 align="center">Nguyen Hang.\</h1>
 
-I'm interested in the intersection of **GPU computing, AI systems, and high-performance software** — particularly how hardware-aware engineering can make computation faster and more efficient.
+\<p align="center">   \<strong>Building systems closer to the hardware.\</strong> \</p>
+
+\<p align="center">   Computer Science @ University of Houston\<br/>   Incoming Software Engineering Intern @ Capital One \</p>
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/nguyen-hang-cs/](https://www.linkedin.com/in/nguyen-hang-cs/)">LinkedIn\</a>   \&nbsp;·\&nbsp;   \<a href="[https://github.com/hidedabush](https://github.com/hidedabush)">GitHub\</a> \</p>
 
 ---
 
-### `01` / Focus
+### `01` — About
 
-- **GPU Computing** — CUDA, parallel algorithms, GPU performance.
-- **AI Systems** — Model quantization, inference optimization, TensorRT.
-- **Systems Engineering** — C++, performance-oriented software, computer architecture.
-- **Software Engineering** — Building reliable applications and scalable backend systems.
+I'm a Computer Science student interested in building efficient software at the intersection of **GPU computing, AI, and systems engineering**.
 
-### `02` / Selected Projects
+I enjoy understanding how things work under the hood — from parallel algorithms and GPU kernels to model inference and software architecture.
 
-| Project | Description | Stack |
-|:--|:--|:--|
-| [Autonomous Inspection Platform](https://github.com/hidedabush/Autonomous-Inspection-Platform) | GPU-accelerated visual inspection with CUDA, ML inference, and hardware integration. | C++ · CUDA · Python |
-| [Neural Network Quantization](https://github.com/hidedabush/Neural-network-Quantization-Study) | Exploring low-precision inference, custom CUDA kernels, and model efficiency. | CUDA · C++ · PyTorch |
-| [QueueSmart](https://github.com/hidedabush/queuesmart-app) | Mobile queue management system with backend services and real-time visit workflows. | React Native · JavaScript |
-| [PCS-UH Website](https://github.com/hidedabush/PCS-UH-website) | Website for the UH Parallel Computing Society. | Next.js · TypeScript · Three.js |
-| [ASTRO-FIT MINI](https://github.com/hidedabush/ASTRO-FIT-MINI) | Sensor-driven exercise monitoring and ML-based fatigue estimation prototype. | Python · PyQt6 · ML |
+Currently exploring ways to make computation faster, more efficient, and more accessible.
 
-### `03` / Tech Stack
+---
+
+### `02` — Selected Work
+
+| Project                                                                                              | Description                                                          | Technologies              |
+| :--------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------- | :------------------------ |
+| [Autonomous Inspection Platform](https://github.com/hidedabush/Autonomous-Inspection-Platform)       | GPU-accelerated visual inspection and autonomous systems.            | C++ · CUDA · Python       |
+| [Neural Network Quantization Study](https://github.com/hidedabush/Neural-network-Quantization-Study) | Exploring model quantization and efficient inference.                | CUDA · C++ · PyTorch      |
+| [QueueSmart](https://github.com/hidedabush/queuesmart-app)                                           | Queue management platform with backend services and visit workflows. | React Native · JavaScript |
+| [PCS-UH Website](https://github.com/hidedabush/PCS-UH-website)                                       | Website development for the UH Parallel Computing Society.           | TypeScript · Three.js     |
+| [ASTRO-FIT MINI](https://github.com/hidedabush/ASTRO-FIT-MINI)                                       | Sensor-driven fitness monitoring and fatigue estimation.             | Python · PyQt6 · ML       |
+
+---
+
+### `03` — Technologies
 
 **Languages**
 
-![C++](https://img.shields.io/badge/C++-1b1b1b?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1b1b1b?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-1b1b1b?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-1b1b1b?style=flat-square&logo=mysql&logoColor=white)
 
-**Technologies**
 
-![CUDA](https://img.shields.io/badge/CUDA-1b1b1b?style=flat-square&logo=nvidia&logoColor=76B900)
-![PyTorch](https://img.shields.io/badge/PyTorch-1b1b1b?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![TensorRT](https://img.shields.io/badge/TensorRT-1b1b1b?style=flat-square&logo=nvidia&logoColor=76B900)
-![React](https://img.shields.io/badge/React-1b1b1b?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-1b1b1b?style=flat-square&logo=typescript&logoColor=3178C6)
-![Git](https://img.shields.io/badge/Git-1b1b1b?style=flat-square&logo=git&logoColor=F05032)
+\
 
-### `04` / Currently Exploring
 
-- GPU kernel optimization and parallel computing.
-- Efficient neural network inference and quantization.
-- Computer architecture and hardware-aware software design.
-- High-performance AI systems.
+**GPU / AI**
 
-### `05` / Connect
 
-[LinkedIn](https://www.linkedin.com/in/nguyen-hang-cs/) · [GitHub](https://github.com/hidedabush) · [Email](mailto:nguyenghangwc@gmail.com)
+\
+
+
+**Development**
+
+
+
+\
+
 
 ---
 
-<p align="center">
-  <sub>Always learning. Always building. Always optimizing.</sub>
-</p>
+### `04` — Currently Exploring
+
+- GPU kernel optimization and parallel computing.
+- Low-precision neural networks and inference efficiency.
+- Computer architecture and hardware-aware software.
+- High-performance AI systems.
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=hidedabush&show_icons=true&hide_border=true&bg_color=00000000&title_color=10B981&icon_color=10B981&text_color=999999](https://github-readme-stats.vercel.app/api?username=hidedabush\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=10B981\&icon_color=10B981\&text_color=999999)" height="145"/>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>Always learning. Always building. Always optimizing.\</sub>
+\</p>
